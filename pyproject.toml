@@ -1,0 +1,29 @@
+[project]
+name = "minirag-mcp"
+version = "0.1.0"
+description = "An MCP interface to MiniRag, with sampling!"
+readme = "README.md"
+authors = [
+    { name = "Stefan Witwicki", email = "stefan@witwicki.info" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=2.13.1",
+    "json-repair>=0.52.3",
+    "minirag-hku",
+    "nltk>=3.9.2",
+    "pipmaster>=1.0.9",
+    "rouge>=1.0.1",
+    "sentence-transformers>=5.1.2",
+    "tiktoken>=0.12.0",
+    "torch>=2.9.0",
+    "transformers>=4.57.1",
+    "pipmaster>=1.0.9",
+    "tenacity>=9.1.2",
+    "nano-vectordb>=0.0.4.3",
+    "openai>=2.8.1",
+    "ollama>=0.6.1",
+]
+
+[tool.uv.sources]
+minirag-hku = { git = "https://github.com/HKUDS/MiniRAG" }
